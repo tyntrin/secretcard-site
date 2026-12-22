@@ -1,0 +1,9 @@
+{
+  "launchGraceSeconds": 120,
+  "minGapSeconds": 90,
+  "minCardsBetween": 6,
+  "breakGapSeconds": 90,
+  "upsellEvery": 2,
+  "rewardMinutes": 30,
+  "rewardCapMinutes": 120
+}
